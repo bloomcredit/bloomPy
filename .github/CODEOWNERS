@@ -2,14 +2,18 @@
 # The two marked sections are maintained by bloomcredit/repo-management.
 # Add this repo's own path rules between them; those lines are yours.
 
+# >>> repo-management: default owner (managed section, do not edit) >>>
+* @bloomcredit/consumer-core
+# <<< repo-management: default owner <<<
+
 # >>> repo-management: shared ownership (managed section, do not edit) >>>
-/.github/           @bloomcredit/platform
-/CODEOWNERS         @bloomcredit/platform
-/SECURITY.md        @bloomcredit/platform
-/packmind.json      @bloomcredit/platform
-/packmind-lock.json @bloomcredit/platform
-/.claude/           @bloomcredit/platform
-/.cursor/           @bloomcredit/platform
-/README.md          @bloomcredit/platform
-/.gitignore         @bloomcredit/platform
+/.github/           @bloomcredit/platform @bloomcredit/consumer-core
+/CODEOWNERS         @bloomcredit/platform @bloomcredit/consumer-core
+/SECURITY.md        @bloomcredit/platform @bloomcredit/consumer-core
+/packmind.json      @bloomcredit/platform @bloomcredit/consumer-core
+/packmind-lock.json @bloomcredit/platform @bloomcredit/consumer-core
+/.claude/           @bloomcredit/platform @bloomcredit/consumer-core
+/.cursor/           @bloomcredit/platform @bloomcredit/consumer-core
+/README.md          @bloomcredit/platform @bloomcredit/consumer-core
+/.gitignore         @bloomcredit/platform @bloomcredit/consumer-core
 # <<< repo-management: shared ownership <<<
