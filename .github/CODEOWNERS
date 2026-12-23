@@ -1,0 +1,15 @@
+# CODEOWNERS
+# The two marked sections are maintained by bloomcredit/repo-management.
+# Add this repo's own path rules between them; those lines are yours.
+
+# >>> repo-management: shared ownership (managed section, do not edit) >>>
+/.github/           @bloomcredit/platform
+/CODEOWNERS         @bloomcredit/platform
+/SECURITY.md        @bloomcredit/platform
+/packmind.json      @bloomcredit/platform
+/packmind-lock.json @bloomcredit/platform
+/.claude/           @bloomcredit/platform
+/.cursor/           @bloomcredit/platform
+/README.md          @bloomcredit/platform
+/.gitignore         @bloomcredit/platform
+# <<< repo-management: shared ownership <<<
